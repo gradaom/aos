@@ -43,10 +43,10 @@
     "lodash.throttle": "^4.1.1"
   },
   "scripts": {
-    "build": "node init && NODE_ENV=production rollup -c",
+    "build": "NODE_ENV=production rollup -c",
     "watch": "NODE_ENV=dev rollup -c -w",
     "serve": "node ./scripts/start-server.js",
-    "dev": "node init && npm-run-all --parallel serve watch",
+    "dev": "npm-run-all --parallel serve watch",
     "test": "yarn lint && NODE_ENV=test node ./scripts/run-cypress-tests.js",
     "test:dev": "cypress open",
     "lint": "eslint src cypress demo scripts",
